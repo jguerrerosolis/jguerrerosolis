@@ -35,7 +35,6 @@ When does the electrocardiograph impulse test protect the ST segment? Exact boun
 <br />
 Under review. <a href="https://doi.org/10.5281/zenodo.24720864">Code on Zenodo.</a>
 <br /><br />
-<a href="https://github.com/jguerrerosolis/iec-60601-2-25-st-fidelity"><img src="https://img.shields.io/github/stars/jguerrerosolis/iec-60601-2-25-st-fidelity?style=flat-square&color=b23a48" alt="GitHub stars"></a>
 </p>
 
 ### Other work
