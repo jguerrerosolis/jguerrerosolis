@@ -12,12 +12,12 @@ Biomedical engineer and independent researcher in Málaga, Spain. I check what m
 </p>
 
 <p align="center">
-  <a href="https://jguerrerosolis.github.io/#st"><img src="assets/prints/st-fidelity.png" width="13%" alt="ECG beat whose ST elevation disappears after a beat-gated median filter"></a>
-  <a href="https://jguerrerosolis.github.io/#kill-tests"><img src="assets/prints/kill-tests.png" width="13%" alt="Bars of what seven ideas achieved against the line they had to reach"></a>
-  <a href="https://jguerrerosolis.github.io/#overload"><img src="assets/prints/ecg-overload.png" width="13%" alt="Recovery tail of an ECG front-end after overload against the simple exponential rule"></a>
-  <a href="https://jguerrerosolis.github.io/#microwave"><img src="assets/prints/microwave.png" width="13%" alt="Illustration of a microwave field entering lossy tissue"></a>
-  <a href="https://jguerrerosolis.github.io/#bandage"><img src="assets/prints/bandage.png" width="13%" alt="Illustration of flexural wave speed along a bandage, free fabric against fabric on tissue"></a>
-  <a href="https://jguerrerosolis.github.io/#catheter"><img src="assets/prints/catheter.png" width="13%" alt="Illustration of radial sensitivity of three electrode spacings on a catheter"></a>
+  <a href="https://jguerrerosolis.github.io/#st"><img src="assets/prints/st-fidelity.png" width="13%" alt="Labelled ECG beat before and after the filter: the +200 µV ST elevation is gone afterwards"></a>
+  <a href="https://jguerrerosolis.github.io/#kill-tests"><img src="assets/prints/kill-tests.png" width="13%" alt="Chart of the share of its pass line that each of the ten kill tests reached"></a>
+  <a href="https://jguerrerosolis.github.io/#overload"><img src="assets/prints/ecg-overload.png" width="13%" alt="Labelled ECG trace clipped at the supply rail by an overload, with the recovery time marked"></a>
+  <a href="https://jguerrerosolis.github.io/#microwave"><img src="assets/prints/microwave.png" width="13%" alt="Labelled cross-section of a thigh with skin and fat, muscle, bone and a compressed zone, above an antenna"></a>
+  <a href="https://jguerrerosolis.github.io/#bandage"><img src="assets/prints/bandage.png" width="13%" alt="Bandage wave kill test: share of legs within 5 mmHg against its pass line"></a>
+  <a href="https://jguerrerosolis.github.io/#catheter"><img src="assets/prints/catheter.png" width="13%" alt="Catheter rings kill test: 94.7 % of withdrawals told apart against a 95 % pass line"></a>
 </p>
 
 ---
@@ -26,7 +26,7 @@ Biomedical engineer and independent researcher in Málaga, Spain. I check what m
 
 <p align="center">
   <a href="https://github.com/jguerrerosolis/iec-60601-2-25-st-fidelity">
-    <img src="assets/prints/banner-st.png" width="100%" alt="ECG at 50 beats per minute with a +200 microvolt ST elevation (grey) and the same ECG after a beat-gated median filter (red), where the elevation is gone">
+    <img src="assets/prints/st-fidelity.png" width="45%" alt="Labelled ECG beat before (grey) and after (red) a beat-gated median filter: the +200 µV ST elevation is gone afterwards">
   </a>
 </p>
 
@@ -39,7 +39,7 @@ Under review. <a href="https://doi.org/10.5281/zenodo.24720864">Code on Zenodo.<
 
 ### Other work
 
-- [**biomedical-kill-tests**](https://github.com/jguerrerosolis/biomedical-kill-tests) · Ten device ideas tested against a kill criterion fixed in advance, with the code and the reason each one failed. · [Site](https://jguerrerosolis.github.io/#kill-tests)
+- [**biomedical-kill-tests**](https://github.com/jguerrerosolis/biomedical-kill-tests) · One collection of ten device ideas, each tested against a kill criterion fixed in advance. For each one: the idea, how it was tested, what came out and why it was abandoned, with the code. · [Site](https://jguerrerosolis.github.io/#kill-tests)
 - **ecg-overload-recovery** · How long a 3.3 V ECG front-end takes to recover from an overload, with closed-form bounds, LTspice and MIT-BIH. *Coming soon.*
 - **microwave-muscle-compression** · Can a microwave antenna under a lying patient sense deep muscle compression? Finite elements, openEMS and Cramér-Rao bounds. *Coming soon.*
 
