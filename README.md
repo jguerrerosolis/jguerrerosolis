@@ -41,7 +41,7 @@ Under review. <a href="https://doi.org/10.5281/zenodo.24720864">Code on Zenodo.<
 ### Other work
 
 - [**biomedical-kill-tests**](https://github.com/jguerrerosolis/biomedical-kill-tests) · One collection of ten device ideas, each tested against a kill criterion fixed in advance. For each one: the idea, how it was tested, what came out and why it was abandoned, with the code. · [Site](https://jguerrerosolis.github.io/#kill-tests)
-- [**oref0-iob-split-bug**](https://github.com/jguerrerosolis/oref0-iob-split-bug) · A bug in oref0, the open-source algorithm behind OpenAPS: a long temp basal can lose its last 30-minute chunk from insulin on board. Exact loss condition proved in Lean 4, a closed-loop replay of the real code with SMB, and a six-line fix with a regression test. · [Site](https://jguerrerosolis.github.io/#oref0)
+- [**oref0-bugs**](https://github.com/jguerrerosolis/oref0-bugs) · Software bugs in oref0, the open-source algorithm behind OpenAPS, each with a reproduction. The main one: a long temp basal can lose its last 30-minute chunk from insulin on board. Exact loss condition proved in Lean 4, a closed-loop replay of the real code with SMB, and a six-line fix with a regression test. · [Site](https://jguerrerosolis.github.io/#oref0)
 - **ecg-overload-recovery** · How long a 3.3 V ECG front-end takes to recover from an overload, with closed-form bounds, LTspice and MIT-BIH. *Coming soon.*
 - **microwave-muscle-compression** · Can a microwave antenna under a lying patient sense deep muscle compression? Finite elements, openEMS and Cramér-Rao bounds. *Coming soon.*
 
